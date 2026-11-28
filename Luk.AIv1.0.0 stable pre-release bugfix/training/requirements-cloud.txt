@@ -1,0 +1,8 @@
+# Install in a Linux CUDA cloud runtime; use that provider's compatible PyTorch build.
+transformers>=5.18,<6
+datasets>=3.0,<5
+trl>=1.15,<2
+peft>=0.21,<1
+accelerate>=1.10,<2
+bitsandbytes>=0.47,<1
+huggingface_hub>=0.30,<2
